@@ -13,7 +13,7 @@
 
 - 🔭 I’m currently working on **Blog posting site**
 
-- 🌱 I’m currently learning **React js in Brocamp**
+- 🌱 I’m currently managing  **Next.js React.js Dashboards @ Parkmate**
 
 - 👯 I’m looking to collaborate on **Projects for startups**
 
@@ -23,9 +23,9 @@
 
 - 💬 I talk about **Coding , Money , Startups**
 
-- 📫 How to reach me? - **Just mail me: whatthe12hell@gmail.com**
+- 📫 How to reach me? - **Just mail me: adwaithkalabham@gmail.com**
 
-- 📄 Know about my experiences [Intern @ Brototype](Intern @ Brototype)
+- 📄 Know about my experiences [SDE @ Parkmate](SDE @ ParkMate)
 
 - ⚡ Fun fact is **undefined**
 
