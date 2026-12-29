@@ -1,52 +1,45 @@
+# Hi, I'm Adwaith 👋
 
+**Full stack developer from Kochi, India.** I build web apps with TypeScript, React, Next.js and Node.js, and I like putting AI into products in a way that keeps people in control.
 
-<h1 align="center">Hi 👋, I'm Adwaith</h1>
-<h3 align="center">A self-taught MERN stack developer from India region of the Earth</h3>
+[Portfolio](https://adwaith-kalabham.vercel.app) · [LinkedIn](https://www.linkedin.com/in/adwaith-kalabham-a601a6244/) · [Email](mailto:adwaithkalabham@gmail.com)
 
-<img align='center' width='350' src='https://media.tenor.com/-UygBh3nnfEAAAAC/coding.gif' alt='gif' />
+## What I'm building
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=vyaveta" alt="vyaveta" /></a> </p>
+### [Clock Work](https://github.com/vyaveta/clock-work)
 
-<p align="left"> <a href="https://twitter.com/adwaithoo" target="_blank"><img src="https://img.shields.io/twitter/follow/adwaithoo?logo=twitter&style=for-the-badge" alt="adwaithoo" /></a> </p>
+A workflow automation platform. You connect steps in a visual editor, and it runs them as background jobs.
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=vyaveta&label=Profile%20views&color=0e75b6&style=flat" alt="vyaveta" /> </p>
+- 40+ node types, including Gmail, Slack, Discord, Notion, GitHub, Supabase and AI models
+- Approval steps that pause a run until a person approves, edits or rejects the result
+- An assistant that builds workflows from text or voice, and asks before it saves or sends anything
+- 80+ automated test files and 30+ feature guides
 
-- 🔭 I’m currently working on **Blog posting site**
+`Next.js` `TypeScript` `tRPC` `PostgreSQL` `Prisma` `Inngest` `WebSockets`
 
-- 🌱 I’m currently managing  **Next.js React.js Dashboards @ Parkmate**
+## Other projects
 
-- 👯 I’m looking to collaborate on **Projects for startups**
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [Reo AI](https://github.com/vyaveta/reo-ai) | A chatbot that answers questions about any web page | Next.js, TypeScript, RAG, Redis |
+| [Crystal Stores](https://github.com/vyaveta/crystal-stores-admin) | An admin dashboard for running several online stores, with Stripe checkout | Next.js, Prisma, MySQL |
+| [Shoe Store](https://github.com/vyaveta/Shoe-Store-Ecommerce-Nodejs-Express-Mongodb) | An online store with cart, coupons, OTP login and Razorpay payments | Node.js, Express, MongoDB |
 
-- 🤝 I’m ready to help with **Personal websites using react and College projects for students**
+## Experience
 
-- 📝 Progress is not a linear graph for sure as it includes ups and downs
+**Software Development Engineer, blyp (formerly ParkMate)** · Oct 2023 – Jun 2026
 
-- 💬 I talk about **Coding , Money , Startups**
+- Built the APIs and dashboard for a parking management system from scratch
+- Improved server performance by 60% by archiving 5.7M documents and optimizing queries
+- Mentored a team of interns
 
-- 📫 How to reach me? - **Just mail me: adwaithkalabham@gmail.com**
+## Tools I use
 
-- 📄 Know about my experiences [SDE @ Parkmate](SDE @ ParkMate)
+**Frontend:** React, Next.js, Redux Toolkit, Tailwind CSS, shadcn/ui\
+**Backend:** Node.js, Express, REST APIs, tRPC, WebSockets\
+**Databases:** PostgreSQL, MongoDB, MySQL, Redis, Prisma\
+**Also:** Docker, AWS, Git, Sentry, Claude Code
 
-- ⚡ Fun fact is **undefined**
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://codepen.io/vyaveta" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="vyaveta" height="30" width="40" /></a>
-<a href="https://twitter.com/adwaithoo" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="adwaithoo" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/adwaith vinod" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="adwaith vinod" height="30" width="40" /></a>
-<a href="https://fb.com/adwaith vinod" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="adwaith vinod" height="30" width="40" /></a>
-<a href="https://instagram.com/le_adwaith" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="le_adwaith" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/vyaveta" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="vyaveta" height="30" width="40" /></a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://babeljs.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/babeljs/babeljs-icon.svg" alt="babel" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
-
-<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/vyaveta" target="_blank"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="Adwaith" /></a><a href="https://ko-fi.com/vyaveta" target="_blank"> <img align="left" src="https://cdn.ko-fi.com/cdn/kofi3.png?v=3" height="50" width="210" alt="vyaveta" /></a></p><br><br><br><br>
-
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=vyaveta&show_icons=true&locale=en&layout=compact" alt="vyaveta" /></p>
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api?username=vyaveta&show_icons=true&locale=en" alt="vyaveta" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=vyaveta&" alt="vyaveta" /></p>
+Open to full stack roles in South India or remote. The quickest way to reach me is [email](mailto:adwaithkalabham@gmail.com).
